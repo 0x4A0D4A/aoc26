@@ -1,0 +1,18 @@
+#+title: Advent of Code 2026
+
+* Advent of Code 2026
+My attempts at the Advent of Code 2026 challenges.
+
+In previous years, I have started Advent of Code with the best of intentions to complete every challenge, but life got in the way.
+In fairness, I had some quite defensible excuses at the time, such as the challenges starting the week before my Christmas exams at university, or being otherwise indisposed.
+I'm sure I'll encounter similar obstacles this year, but I intend to nevertheless complete every challenge, regardless of whether or not I get around to it on the actual day.
+Like my attempts in previous years, I'll likely complete each challenge in Perl, as it's the language that I think is the most fun, but I reserve the right to employ whatever language I feel like for any particular challenge.
+The only rules or constraints I have set for myself are as follows:
+
+** My Rules
+1. *Complete each challenge:* missing a day (or several) is perfectly acceptable, but all challenges must be completed by the 6th of January 2027 (the Feast of the Epiphany / the end of the Christmas period).
+   If catch-up is required, it is acceptable to complete the latest challenge first before moving to the older ones, if so desired.
+2. *No AI usage whatsoever:* while vibe-coding through these challenges is obviously not in the spirit of them, I am also restraining myself from asking even innocent questions like "How do you do a for-each loop in Perl?" or whatever else might occur to me while working on these challenges.
+   Answers to these questions can be sought online or in the fourth edition copy of /Programming Perl/ that has been sitting untouched on my shelf for many a moon now.
+3. *No copying:* again, it hardly needs said that such a technique would violate the spirit of the game, but I shall not under any circumstances consult someone else's solution to help me write mine.
+   I can spy on other people's challenges and lament my shortcomings after I've completed them myself.
