@@ -1,6 +1,5 @@
 #+title: Advent of Code 2026
 
-* Advent of Code 2026
 My attempts at the Advent of Code 2026 challenges.
 
 In previous years, I have started Advent of Code with the best of intentions to complete every challenge, but life got in the way.
